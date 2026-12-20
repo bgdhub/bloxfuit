@@ -3,9 +3,9 @@
 local CONFIG = {
 	Name = "Bgd Hub",
 	KeyListURL = "https://raw.githubusercontent.com/bogiadatindo-dot/test1/refs/heads/main/keys.json",
-	UIURL = "https://raw.githubusercontent.com/bogiadatindo-dot/test1/refs/heads/main/NoxUI.lua",
+	UIURL = "https://raw.githubusercontent.com/bgdhub/bloxfuit/refs/heads/main/BgdUI.lua",
 	MainURL = "https://raw.githubusercontent.com/bogiadatindo-dot/test1/refs/heads/main/NoxHubMain.lua",
-	LoaderURL = "https://raw.githubusercontent.com/bogiadatindo-dot/test1/refs/heads/main/NoxLoader.lua",
+	LoaderURL = "https://raw.githubusercontent.com/bgdhub/bloxfuit/refs/heads/main/BgdLoader.lua",
 	GetKeyURL = "https://discord.gg/YOUR_INVITE", -- nut "Get Key" se copy link nay
 	Discord = "https://discord.gg/YOUR_INVITE",
 	SaveFolder = "BgdHub",
